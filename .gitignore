@@ -1,0 +1,15 @@
+dist/
+build/
+*.zip
+*.log
+*.dmp
+*.tmp
+*.bak
+clientmap_*.json
+ClientMap_boot.log
+UE4SS.log
+vortex.deployment*.json
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

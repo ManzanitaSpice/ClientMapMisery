@@ -1,0 +1,43 @@
+local Config = {
+    modName = "ClientMap",
+    version = "0.1.0",
+    enableDebug = true,
+    enableScreenNotify = false,
+    enableExperimentalWidgetHooks = false,
+    enableAutoCanvasRenderer = false,
+    enableExternalOverlay = true,
+    maxDebugLogs = 200,
+    maxMarkers = 9,
+    markerRemoveDistance = 500.0,
+    saveFileName = "clientmap_markers.json",
+    mapToggleKey = nil,
+    addMarkerKey = false,
+    removeMarkerKey = "",
+    debugPositionKey = "",
+    debugPositionAltKey = nil,
+    listMarkersKey = "",
+    scanClassesKey = "",
+    runtimeUiScanKey = "",
+    uiProbeKey = "",
+    widgetHookKey = "",
+    backendReportKey = "",
+    helpKey = "",
+    minimapToggleKey = "N",
+    zoomInKey = false,
+    zoomInAltKey = "",
+    zoomOutKey = false,
+    zoomOutAltKey = "",
+    centerMapKey = "",
+    rotateMinimapKey = "",
+    gridKey = "",
+    fogDebugKey = "",
+    resetExplorationKey = "",
+    scannerKeywords = {
+        "Player", "Character", "Pawn", "Controller", "LocalPlayer",
+        "HUD", "Widget", "UI", "Map", "MiniMap", "Compass",
+        "Marker", "Waypoint", "POI", "Location",
+        "Emission", "Nuclear", "Blast", "Blowout", "Radiation", "Storm", "Anomaly", "Surge"
+    }
+}
+
+return Config

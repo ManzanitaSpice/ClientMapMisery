@@ -1,0 +1,68 @@
+ClientMap - Instalacion manual
+================================
+
+1. Instala UE4SS para MISERY primero.
+
+ClientMap es un mod Lua de UE4SS. No incluye UE4SS y no funciona si UE4SS no esta instalado.
+
+2. Extrae este ZIP.
+
+Debe aparecer una carpeta llamada:
+
+ClientMap
+
+3. Copia la carpeta ClientMap completa dentro de:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/
+
+4. La ruta final correcta debe ser:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/enabled.txt
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/Scripts/main.lua
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/ClientMap_boot.log
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/mods.txt
+
+Error comun:
+
+NO debe quedar asi:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/ClientMap/
+
+Si ves doble ClientMap, mueve la carpeta interna ClientMap directamente a Mods.
+
+5. Registra el mod en mods.txt.
+
+Abre o crea:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/mods.txt
+
+Asegurate de que tenga esta linea:
+
+ClientMap : 1
+
+No borres otras lineas de otros mods.
+
+6. Abre MISERY y revisa los logs de UE4SS.
+
+Busca:
+
+[ClientMap] Loaded
+
+Tambien puede generarse un log de diagnostico:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/ClientMap_boot.log
+o, si tu instalacion de UE4SS usa la ruta clasica:
+MISERY/MISERY/Binaries/Win64/Mods/ClientMap/ClientMap_boot.log
+
+Si no aparece, confirma que UE4SS carga correctamente y que enabled.txt existe dentro de ClientMap.
+
+Teclas dentro del juego:
+
+N = abrir/cerrar minimapa
+NUM 1-9 = agregar o reemplazar marcador local en ese slot
+NUM * = sincronizar cronometro de emision / explosion nuclear
+NUM + = sumar 1 minuto al ciclo del cronometro
+NUM - = restar 1 minuto al ciclo del cronometro
+NUM / = reiniciar ciclo del cronometro
+
+Las teclas F, Alt y los escaneres de runtime estan desactivados en modo estable.

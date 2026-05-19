@@ -1,0 +1,55 @@
+ClientMap - Instalacion con instalador PowerShell
+=================================================
+
+Recomendado para la mayoria de jugadores: usar Vortex con la extension de MISERY.
+
+Este instalador PowerShell es opcional y requiere UE4SS instalado previamente.
+No descarga UE4SS y no modifica otros mods.
+
+Pasos:
+
+1. Extrae este ZIP completo en una carpeta temporal.
+
+2. Haz clic derecho sobre:
+
+install-clientmap.ps1
+
+3. Elige "Ejecutar con PowerShell".
+
+Si Windows bloquea scripts, abre PowerShell en la carpeta extraida y ejecuta:
+
+powershell -ExecutionPolicy Bypass -File install-clientmap.ps1
+
+4. El instalador intentara detectar Steam y MISERY automaticamente.
+
+Si no encuentra MISERY, te pedira la ruta manual a la carpeta del juego. Ejemplo:
+
+C:\Program Files (x86)\Steam\steamapps\common\MISERY
+
+5. El instalador validara que exista:
+
+MISERY/MISERY/Binaries/Win64/
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/
+
+Si ue4ss/Mods no existe, instala UE4SS para MISERY primero o usa Vortex.
+
+6. La ruta final correcta debe ser:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/enabled.txt
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/Scripts/main.lua
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/ClientMap_boot.log
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/mods.txt
+
+El instalador agrega o actualiza esta linea sin borrar otros mods:
+
+ClientMap : 1
+
+7. Abre MISERY y busca en los logs de UE4SS:
+
+[ClientMap] Loaded
+
+Tambien revisa si existe:
+
+MISERY/MISERY/Binaries/Win64/ue4ss/Mods/ClientMap/ClientMap_boot.log
+o, si tu instalacion de UE4SS usa la ruta clasica:
+MISERY/MISERY/Binaries/Win64/Mods/ClientMap/ClientMap_boot.log

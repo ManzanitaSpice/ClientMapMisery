@@ -1,0 +1,10 @@
+{
+  "name": "ClientMap",
+  "version": "0.1.0",
+  "game": "MISERY",
+  "loader": "UE4SS",
+  "type": "client-side",
+  "distribution": ["vortex", "manual", "installer"],
+  "description": "Client-side map/minimap base with local markers for MISERY.",
+  "author": "Manzanita"
+}
